@@ -1,8 +1,11 @@
 # git-workshop-2
 More playing around with git!
 
-I am in Cambridge
+I am in California
 
 Classes:
-Fourier Analysis
-Statistical Data Analysis
+English
+History
+Spanish
+Theatre
+Math
